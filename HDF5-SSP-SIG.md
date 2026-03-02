@@ -7,7 +7,7 @@
 
 # Meeting Etiquette
 
-To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 SSP SIG meetings. These bi-weekly online sessions facilitate discussion, decision-making, and relationship-building. Let's ensure our meetings are productive and valuable!
+To support effective collaboration, inclusive participation, and progress toward our shared goals, the following etiquette applies to all HDF5 SSP SIG meetings. These monthly online sessions facilitate discussion, decision-making, and relationship-building. Let's ensure our meetings are productive and valuable!
 
 > [!IMPORTANT]  
 > This meeting **does NOT** provide technical support, in-person PR reviews, or granular reviews of PR details.
