@@ -1,4 +1,4 @@
-💻 Zoom link: https://us06web.zoom.us/j/89601195963 <br>
+💻 Zoom link: https://us06web.zoom.us/j/82445234681 <br>
 🗒️ 2026 Agenda/Notes: https://github.com/HDFGroup/hdf5-ssp-sig/wiki/2026
 
 > [!NOTE]
