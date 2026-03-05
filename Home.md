@@ -17,6 +17,7 @@ Welcome to the **HDF5-SSP-SIG** wiki!
 * [HDF5 CVE Test Suite](https://github.com/HDFGroup/cve_hdf5)
 * [HDF5-related CVE issues](https://www.cve.org/CVERecord/SearchResults?query=hdf5)
 * [OpenSSF Best Practices Badge Program](https://www.bestpractices.dev/en)
+* [GNU poke - The extensible editor for structured binary data](https://www.jemarch.net/poke)
 
 ### Articles
 
