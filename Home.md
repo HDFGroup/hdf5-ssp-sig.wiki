@@ -1,6 +1,7 @@
 Welcome to the **HDF5-SSP-SIG** wiki!
 
-👉 Please take a few minutes to take our [HDF5 SSP survey](https://forms.gle/tzV4dJnpqtSXVR8R9)! 👈
+> [!IMPORTANT]
+> Please take a few minutes to complete the [HDF5 SSP survey](https://forms.gle/tzV4dJnpqtSXVR8R9)!
 
 ## Resources
 
