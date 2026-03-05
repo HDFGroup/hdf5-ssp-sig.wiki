@@ -12,6 +12,8 @@ Welcome to the **HDF5-SSP-SIG** wiki!
 ### Projects
 
 * [Collaborative Research: CICI:TCR:S2-D2: Securing Self-describing Data, Formats, and Libraries](https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2419722)
+* [HDF5 CVE Test Suite](https://github.com/HDFGroup/cve_hdf5)
+* [HDF5-related CVE issues](https://www.cve.org/CVERecord/SearchResults?query=hdf5)
 
 ### Articles
 
