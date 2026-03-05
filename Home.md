@@ -19,6 +19,7 @@ Welcome to the **HDF5-SSP-SIG** wiki!
 
 * [CASSE: Targeted Threat Modeling for Data Management Libraries](https://dl.acm.org/doi/full/10.1145/3731599.3767556)
 * [Framing Software Component Transparency: Establishing a Common Software Bill of Materials (SBOM)](https://www.cisa.gov/sites/default/files/2024-10/SBOM%20Framing%20Software%20Component%20Transparency%202024.pdf)
+* [Securing HDF5 Plugins with Digital Signatures](https://dl.acm.org/doi/full/10.1145/3731599.3767557)
 
 ### Media
 
