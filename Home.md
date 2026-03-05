@@ -17,7 +17,7 @@ Welcome to the **HDF5-SSP-SIG** wiki!
 
 ### Media
 
-* [Award Press Release](https://www.hdfgroup.org/2025/12/10/the-hdf-group-receives-u-s-national-science-foundation-nsf-safe%e2%80%91ose-award-to-strengthen-hdf5-security-for-science-industry-and-national-security/)
+* [NSF Award Press Release](https://www.hdfgroup.org/2025/12/10/the-hdf-group-receives-u-s-national-science-foundation-nsf-safe%e2%80%91ose-award-to-strengthen-hdf5-security-for-science-industry-and-national-security/)
 * [HDF5 SHINES project info](https://www.hdfgroup.org/projects/hdf5-shines/)
 * [Safety, Security, and Privacy in HDF5: A Shared Vocabulary](https://www.hdfgroup.org/2026/01/26/safety-security-and-privacy-in-hdf5-a-shared-vocabulary/)
 * [SBOMs & Sunshine: The HDF5 SHINES Check-In](https://youtu.be/CKHMA7N2NTQ)
